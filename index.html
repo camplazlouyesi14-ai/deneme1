@@ -5,68 +5,58 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>İyi Ki Doğdun Azra 🌙</title>
 
-<link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&family=Roboto+Slab:wght@400;700&display=swap" rel="stylesheet">
-
 <style>
+/* GENEL */
 body{
   margin:0;
-  font-family:'Patrick Hand', cursive;
+  padding:0;
   background:linear-gradient(to bottom,#0b1d3a,#1c3b5a);
   color:white;
+  font-family:Arial, Helvetica, sans-serif;
   text-align:center;
-  overflow-x:hidden;
 }
 
-header{padding:40px 20px;}
-h1{font-family:'Roboto Slab',serif;font-size:2.4rem;}
-h2{opacity:.9;font-weight:400;}
+/* BAŞLIK */
+header{
+  padding:40px 20px;
+}
+header h1{
+  font-size:2.2rem;
+  margin-bottom:10px;
+}
+header p{
+  opacity:0.85;
+}
 
+/* ELEMENTLER */
 .elements{
   display:flex;
   justify-content:center;
   gap:30px;
-  margin:40px 0;
   flex-wrap:wrap;
+  margin:40px 0;
 }
 
-/* ORTAK VİDEO */
+.element{
+  width:140px;
+}
+
 .element video{
-  width:110px;
-  height:110px;
+  width:140px;
+  height:140px;
   object-fit:contain;
-}
-
-/* APPA */
-#appa{
-  position:fixed;
-  bottom:40px;
-  left:-250px;
-  width:220px;
-  animation:appaFly 6s ease-out forwards;
-}
-
-@keyframes appaFly{
-  0%{left:-250px;}
-  100%{left:calc(50% - 110px);}
-}
-
-/* APPA MESAJI */
-#appaMsg{
-  display:none;
-  margin-top:30px;
-  font-size:1.3rem;
-  max-width:600px;
-  margin-left:auto;
-  margin-right:auto;
-  background:rgba(0,0,0,.35);
-  padding:20px;
+  background:black; /* görünürlük garantisi */
   border-radius:16px;
+}
+
+.element p{
+  margin-top:10px;
 }
 
 /* FOOTER */
 footer{
-  margin:60px 0 30px;
-  opacity:.8;
+  margin:50px 0 30px;
+  opacity:0.7;
 }
 </style>
 </head>
@@ -75,36 +65,31 @@ footer{
 
 <header>
   <h1>İyi Ki Doğdun Azra 🌙</h1>
-  <h2>Dört element senin için birleşti</h2>
+  <p>Dört element senin için hareket ediyor</p>
 </header>
 
 <section class="elements">
 
-  <!-- SU (şimdilik emoji, istersek MP4 ekleriz) -->
+  <!-- 🔥 ATEŞ -->
   <div class="element">
-    <span style="font-size:3rem;">🌊</span>
-    <p>Su</p>
-  </div>
-
-  <!-- ATEŞ -->
-  <div class="element">
-    <video autoplay loop muted playsinline>
+    <video autoplay loop muted playsinline preload="auto">
       <source src="free-fire-animation-gif-download-12152388.mp4" type="video/mp4">
+      Tarayıcınız video desteklemiyor.
     </video>
     <p>Ateş</p>
   </div>
 
-  <!-- HAVA -->
+  <!-- 🌪️ HORTUM -->
   <div class="element">
-    <video autoplay loop muted playsinline>
+    <video autoplay loop muted playsinline preload="auto">
       <source src="free-tornado-animation-gif-download-12152595.mp4" type="video/mp4">
     </video>
     <p>Hava</p>
   </div>
 
-  <!-- FİLİZ -->
+  <!-- 🌱 FİLİZ -->
   <div class="element">
-    <video autoplay loop muted playsinline>
+    <video autoplay loop muted playsinline preload="auto">
       <source src="sprout-animation-gif-download-10201460.mp4" type="video/mp4">
     </video>
     <p>Toprak</p>
@@ -112,28 +97,9 @@ footer{
 
 </section>
 
-<!-- APPA -->
-<img id="appa" src="https://i.ibb.co/3C7t4XJ/appa-avatar.png" alt="Appa">
-
-<div id="appaMsg">
-  Azra 💙  
-  <br><br>
-  Appa dedi ki:  
-  <br>
-  “Bazı insanlar dört elementten de güçlüdür.  
-  İyi ki doğdun.”
-</div>
-
 <footer>
   Avatar’ın Yunus
 </footer>
-
-<script>
-/* APPA MESAJ GECİKMELİ */
-setTimeout(()=>{
-  document.getElementById("appaMsg").style.display="block";
-},6000);
-</script>
 
 </body>
 </html>
